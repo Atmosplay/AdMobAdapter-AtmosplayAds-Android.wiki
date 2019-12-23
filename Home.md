@@ -133,7 +133,7 @@ i. Check whether third-party ad source has been added successfully. In the [Apps
 ![img](imgs/016mediationgroupcreate9.png)
 
 # Test 
-You are available to use the following ID when testing your App (no charge). Please replace them with the ID you applied in [Atmosplay Ads](hhttps://sellers.atmosplay.net/) when you publish your App.
+You are available to use the following ID when testing your App (no charge). Please replace them with the ID you applied in [Atmosplay Ads](https://sellers.atmosplay.net/) when you publish your App.
 
 |Ad Format|App_ID|Ad_Unit_id|
 |---|---|---|
