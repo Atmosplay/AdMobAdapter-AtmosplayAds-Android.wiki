@@ -108,13 +108,18 @@ f. Fill in the label of custom ad resource, using Atmosplay Network as an exampl
 g. Configure Atmosplay Network ad source. Fill in full adapter class name in "Class Name" (as the following image shows, the class name in the picture is just a sample, please use the following adapter name), 
 
 Banner's adapter is 
-`com.atmosplayads.admobadapter.AtmosplayAdsBanner`, 
 
-Interstitial's adapter is `com.atmosplayads.admobadapter.AtmosplayAdsInterstitial`, 
+`com.atmosplayads.admobadapter.AtmosplayAdsBanner`
 
-Rewarded Video's adapter is `com.atmosplayads.admobadapter.AtmosplayAdsRewardedVideo`. 
+Interstitial's adapter is 
 
-You need fill in the appId and unitId into the Parameter box, the first one is the [App ID](https://sellers.zplayads.com/#/app/appList/) and the second one is the [Ad Unit ID](https://sellers.zplayads.com/#/ad/placeList/), which you applied on Atmosplay Ads. Click "DONE" to complete configuration.
+`com.atmosplayads.admobadapter.AtmosplayAdsInterstitial`
+
+Rewarded Video's adapter is 
+
+`com.atmosplayads.admobadapter.AtmosplayAdsRewardedVideo`
+
+You need fill in the appId and unitId into the Parameter box, the first one is the [App ID](https://sellers.atmosplay.net/#/app/appList/) and the second one is the [Ad Unit ID](https://sellers.atmosplay.net/#/ad/placeList/), which you applied on Atmosplay Ads. Click "DONE" to complete configuration.
 
 ```json
 {"appId":"youAppId","unitId":"yourUnitId"}
@@ -124,11 +129,11 @@ You need fill in the appId and unitId into the Parameter box, the first one is t
 h. You can see Atmosplay Network in Ad sources list. Click "SAVE" to complete Atmosplay configuration.
 ![img](imgs/015mediationgroupcreate8.png)
 
-i. Check whether third-party ad source has been added successfully. In the [Apps list](https://sellers.zplayads.com/#/app/appList/), find the application and ad unit selected in step d. The active number in the "mediation groups" increased, indicating that the ad source is successfully configured.
+i. Check whether third-party ad source has been added successfully. In the [Apps list](https://sellers.atmosplay.net/#/app/appList/), find the application and ad unit selected in step d. The active number in the "mediation groups" increased, indicating that the ad source is successfully configured.
 ![img](imgs/016mediationgroupcreate9.png)
 
 # Test 
-You are available to use the following ID when testing your App (no charge). Please replace them with the ID you applied in [Atmosplay Ads](https://sellers.zplayads.com/) when you publish your App.
+You are available to use the following ID when testing your App (no charge). Please replace them with the ID you applied in [Atmosplay Ads](hhttps://sellers.atmosplay.net/) when you publish your App.
 
 |Ad Format|App_ID|Ad_Unit_id|
 |---|---|---|
