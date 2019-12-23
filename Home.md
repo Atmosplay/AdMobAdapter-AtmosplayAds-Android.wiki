@@ -47,15 +47,15 @@ dependencies {
 About integrating of AdMob, please refers to [Official Documentation](https://developers.google.com/admob/android/quick-start#import_the_mobile_ads_sdk)
 
 ## Import Atmosplay Ads Adapter into project 
-Bannder Adapter：[AtmosplayAdsBanner.java](./admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsBanner.java)
+Bannder Adapter：[AtmosplayAdsBanner.java](https://github.com/Atmosplay/AdMobAdapter-AtmosplayAds-Android/blob/master/admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsBanner.java)
 
-Interstitial Adapter：[AtmosplayAdsInterstitial.java](./admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsInterstitial.java)
+Interstitial Adapter：[AtmosplayAdsInterstitial.java](https://github.com/Atmosplay/AdMobAdapter-AtmosplayAds-Android/blob/master/admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsInterstitial.java)
 
-Rewarded Video Adapter：[AtmosplayRewardedVideo.java](./admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayRewardedVideo.java)
+Rewarded Video Adapter：[AtmosplayAdsRewardedVideo.java](https://github.com/Atmosplay/AdMobAdapter-AtmosplayAds-Android/blob/master/admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsRewardedVideo.java)
 
-Admob Rewarded old Custom Events Adapter：[AtmosplayAdsRewardedVideoLegacy.java](./admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsRewardedVideoLegacy.java)
+Admob Rewarded old Custom Events Adapter：[AtmosplayAdsRewardedVideoLegacy.java](https://github.com/Atmosplay/AdMobAdapter-AtmosplayAds-Android/blob/master/admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsRewardedVideoLegacy.java)
 
-Util Class(which contains some common methods, such as parsing the json issued by AdMob, or converting the error code)：[AtmosplayAdsUtil.java](./admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsUtil.java)
+Util Class(which contains some common methods, such as parsing the json issued by AdMob, or converting the error code)：[AtmosplayAdsUtil.java](https://github.com/Atmosplay/AdMobAdapter-AtmosplayAds-Android/blob/master/admobadapter/src/main/java/com/atmosplayads/admobadapter/AtmosplayAdsUtil.java)
 
 > If you want to know more about Adapter and Request, please refer to the code sample in [DEMO](https://github.com/Atmosplay/AdMobAdapter-AtmosplayAds-Android).
 
